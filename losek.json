@@ -1,0 +1,25 @@
+{
+  "format": "farcaster sticker pack",
+  "version": 1,
+  "id": "fyns",
+  "name": "fire in space more realistic than ns existence",
+  "description": "A collection of Dogs reaction stickers.",
+  "author": {
+    "name": "Njal"
+  },
+  "stickers": [
+    {
+      "id": "fire-in-space",
+      "name": "fire-in-space",
+      "alt": "fire-in-space",
+      "url": "https://blush-ready-snail-415.mypinata.cloud/ipfs/bafkreichhllqlucjnikuxg4vuue5ind23l43knnf4iedly5ysgrytoo3bq",
+      "mimeType": "image/webp",
+      "width": 499,
+      "height": 512,
+      "sha256": "473ad705d0496a154b9b95a509d4347adaf9b535a5e20835e3b891a389b9db0c",
+      "tags": [
+        "fire-in-space"
+      ]
+    }
+  ]
+}
